@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>بورتفوليو علي نعمة</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>علي نعمة</h1>
+    <p>مصمم بصري ومدير إبداعي</p>
+  </header>
+
+  <section id="about">
+    <h2>من أنا؟</h2>
+    <p>أنا علي نعمة، أعمل في مجال التصميم الإبداعي والإعلانات، لدي خبرة أكثر من 5 سنوات في بناء العلامات التجارية.</p>
+  </section>
+
+  <section id="projects">
+    <h2>أعمالي</h2>
+    <ul>
+      <li><a href="https://www.behance.net/qsskartwnyfb12" target="_blank">معرض أعمالي على Behance</a></li>
+      <li>مشروع: براند أويالوش لمنتجات الشعر</li>
+      <li>شعار مدينة أور السياحية</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>تواصل معي</h2>
+    <p>الإيميل: alinaema@example.com</p>
+    <p>إنستغرام: <a href="https://instagram.com/yourusername" target="_blank">@yourusername</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 علي نعمة</p>
+  </footer>
+</body>
+</html>
